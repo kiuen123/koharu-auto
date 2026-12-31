@@ -112,3 +112,7 @@ cargo test
 ## Lưu ý bản quyền
 
 Truyện và bản dịch thuộc về tác giả, nhà xuất bản và nhóm dịch tương ứng. Hãy tuân thủ [quy định của MangaDex](https://mangadex.org/rules) và chỉ chia sẻ bản dịch khi bạn có quyền. Đây là dự án độc lập, không thuộc MangaDex hay Koharu.
+
+## Giấy phép
+
+Mã nguồn phát hành theo [giấy phép MIT](LICENSE).
