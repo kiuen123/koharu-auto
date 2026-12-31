@@ -1,0 +1,12 @@
+library_dir = "truyen"
+koharu_url = "http://127.0.0.1:7878/mcp"
+
+[image_format]
+type = "jpeg"
+quality = 90
+
+# Cấu hình đăng truyện lên MangaDex (mặc định tắt; chỉ bật khi đã xem xét quy định)
+[upload]
+enabled = false
+# Danh sách UUID nhóm dịch (tối đa 10; để trống nếu đăng cá nhân)
+group_ids = []

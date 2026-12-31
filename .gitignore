@@ -1,0 +1,12 @@
+target/
+truyen/
+state.json
+state.lock
+
+# Ghi chú và công cụ riêng trên máy
+.claude/
+.codegraph/
+.mcp.json
+codegraph.json
+plan.html
+.env*
